@@ -1,7 +1,7 @@
 [
   {
     "name": "User Rights",
-    "endpoint": "http://193.24.234.188/collection-api/v1/",
+    "endpoint": "http://52.48.164.204/collection-api/v1/",
     "federated": true
   },
   {
