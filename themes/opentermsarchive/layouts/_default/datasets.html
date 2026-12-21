@@ -8,8 +8,9 @@
           {{ $collections := where site.RegularPages.ByWeight "Section" "collections" }}
           {{ $collectionsFederated := where $collections ".Params.federated" true }}
           {{ range $collectionsFederated }}
+            {{ $datasetURL := .Params.dataset | default (printf "https://github.com/openTermsArchive/%s-versions/releases/latest" .Params.id) }}
             <li>
-              <a href="https://github.com/openTermsArchive/{{ .Params.id }}-versions/releases/latest" target="_blank" rel="noopener">
+              <a href="{{ $datasetURL }}" target="_blank" rel="noopener">
                 {{ .Params.name }}
               </a>
               <br >
