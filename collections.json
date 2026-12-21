@@ -4,10 +4,11 @@
     "name": "User Rights",
     "tagline": "Social media platforms where User Rights supports appeals",
     "description": "[User Rights](https://www.user-rights.org/) is an independent and free of charge [out-of-court dispute settlement body](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement) under the European Union’s Digital Services Act. It evaluates whether actions like content removal or decision to leave content on a platform after being notified of its potential illegality are justified. Their assessments are based on European law, considering freedom of expression and other fundamental rights, as well as on the platforms’ own terms.\nThis collection ensures that the rules used for case review are always up to date and that those in force at the time of complaint can be referenced without ambiguity.",
-    "dataset": "https://github.com/OpenTermsArchive/user-rights-versions/releases",
+    "dataset": "http://52.48.164.204/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/user-rights-declarations",
     "versions": "https://github.com/OpenTermsArchive/user-rights-versions",
     "snapshots": "https://github.com/OpenTermsArchive/user-rights-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/user-rights-tracking-results",
     "languages": [
       "en"
     ],
@@ -49,7 +50,7 @@
     },
     "totalServices": 6,
     "totalTerms": 36,
-    "engineVersion": "17.0.1",
+    "engineVersion": "17.1.0",
     "endpoint": "http://52.48.164.204/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -59,10 +60,11 @@
     "name": "Generative AI Contrib",
     "tagline": "Open to all contributions on generative AI services",
     "description": "The **Generative AI Contrib** collection tracks terms of generative AI services and is open to all contributions.\n\nIt was initially created by the [Sciences Po Law School Clinic's](https://www.sciencespo.fr/ecole-droit/en/clinic/presentation/) for the project “Artifical Intelligence (AI) Ethics and Regulation Watch” of the [DIGILAW](https://www.sciencespo.fr/ecole-droit/en/clinic/digilaw/) research program. Its aim was to assess the evolution of compliance of generative AI services with draft regulatory laws, and to study the impact of changes in the regulatory landscape.\n\nAt the end of the research project, the collection was taken over by volunteers and open to all contributions.\n",
-    "dataset": "https://github.com/OpenTermsArchive/genai-contrib-versions/releases",
+    "dataset": "http://86.54.83.121/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/genai-contrib-declarations",
     "versions": "https://github.com/OpenTermsArchive/genai-contrib-versions",
     "snapshots": "https://github.com/OpenTermsArchive/genai-contrib-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/genai-contrib-tracking-results",
     "donations": "https://opencollective.com/opentermsarchive/projects/genai-contrib",
     "logo": "https://opentermsarchive.org/images/collections/generative-ai.png",
     "languages": [
@@ -110,7 +112,7 @@
     },
     "totalServices": 50,
     "totalTerms": 142,
-    "engineVersion": "17.0.1",
+    "engineVersion": "17.1.0",
     "endpoint": "http://86.54.83.121/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -120,10 +122,11 @@
     "name": "Platform Governance Archive",
     "tagline": "Major global social media services",
     "description": "The **Platform Governance Archive** (PGA) collection tracks the terms of major global social media services.\n\nThis data is maintained and analysed by the [Platform Governance Archive](https://www.platformgovernancearchive.org/) at the Universität Bremen's [Center for Media Communication and Information Research (ZeMKI)](https://www.uni-bremen.de/zemki).\n\nThis initiative offers researchers, journalists and citizens the tools to analyze how platforms structure and regulate communication and interaction in our societies.\n\nIt also aims to promote greater transparency and accountability of these powerful digital services.\n",
-    "dataset": "https://github.com/OpenTermsArchive/pga-versions/releases",
+    "dataset": "http://134.102.58.70/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/pga-declarations",
     "versions": "https://github.com/OpenTermsArchive/pga-versions",
     "snapshots": "https://github.com/OpenTermsArchive/pga-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/pga-tracking-results",
     "donations": "https://opencollective.com/opentermsarchive",
     "logo": "https://opentermsarchive.org/images/collections/platform-governance-archive.png",
     "languages": [
@@ -172,7 +175,7 @@
     },
     "totalServices": 26,
     "totalTerms": 121,
-    "engineVersion": "17.0.1",
+    "engineVersion": "17.1.0",
     "endpoint": "http://134.102.58.70/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -182,10 +185,11 @@
     "name": "GenAI Governance Archive",
     "tagline": "Major global generative AI services",
     "description": "\nThe **Generative AI Governance Archive** collection tracks the terms of major global Generative AI (GenAI) providers.\n\nThis is the second collection from the team behind [Platform Governance Archive](https://www.platformgovernancearchive.org/) which is maintained by the [Lab Platform Governance, Media and Technology (PGMT)](https://platform-governance.org/) at the University of Bremen [Center for Media Communication and Information Research (ZeMKI)](https://zemki.uni-bremen.de/).\n\nThe collection tracks policies of major GenAI providers as they emerge and develop. In so doing, it offers fellow researchers, journalists, and citizens the tools to analyze how GenAI providers regulate the use of their products.\n\nUltimately, the collection aims to promote greater transparency and accountability of these powerful digital services.\n",
-    "dataset": "https://github.com/OpenTermsArchive/genai-eu-versions/releases",
+    "dataset": "http://134.102.58.170/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/genai-eu-declarations",
     "versions": "https://github.com/OpenTermsArchive/genai-eu-versions",
     "snapshots": "https://github.com/OpenTermsArchive/genai-eu-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/genai-eu-tracking-results",
     "languages": [
       "en"
     ],
@@ -227,7 +231,7 @@
     },
     "totalServices": 13,
     "totalTerms": 51,
-    "engineVersion": "17.0.1",
+    "engineVersion": "17.1.0",
     "endpoint": "http://134.102.58.170/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -618,10 +622,11 @@
     "name": "Contrib",
     "tagline": "Collection open to all contributions",
     "description": "The **Contrib** collection gathers terms spanning a wide variety of industries and jurisdictions.\n\nIt was initially created thanks to a collaboration with [TOSBack](https://tosback.org/), which enabled the import of its data history.\n\nIt's the largest collections in the federation, tracking over 300 services maintained by volunteer contributors. It is also a good entry point into the Open Terms Archive ecosystem to become familiar with monitoring and change analysis.\n\nThe data in this collection has been reused in a variety of projects, from research into the impact of social media usage conditions on human rights, to improving the readability of documents.\n",
-    "dataset": "https://github.com/OpenTermsArchive/contrib-versions/releases",
+    "dataset": "http://86.54.83.7/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/contrib-declarations",
     "versions": "https://github.com/OpenTermsArchive/contrib-versions",
     "snapshots": "https://github.com/OpenTermsArchive/contrib-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/contrib-tracking-results",
     "donations": "https://opencollective.com/opentermsarchive/projects/contrib-collection",
     "logo": "https://opentermsarchive.org/images/collections/contrib.png",
     "languages": [
@@ -676,7 +681,7 @@
     },
     "totalServices": 390,
     "totalTerms": 840,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://86.54.83.7/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -686,10 +691,11 @@
     "name": "Kenya",
     "tagline": "Largest digital services used in Kenya",
     "description": "The **Kenya** collection tracks changes to the terms of use of the largest digital services used in Kenya and written in English.\n\nThis collection is maintained by Clifford Ouma and volunteer contributors.\n",
-    "dataset": "https://github.com/OpenTermsArchive/kenya-versions/releases",
+    "dataset": "http://102.68.86.60/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/kenya-declarations",
     "versions": "https://github.com/OpenTermsArchive/kenya-versions",
     "snapshots": "https://github.com/OpenTermsArchive/kenya-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/kenya-tracking-results",
     "donations": "https://opencollective.com/opentermsarchive/projects/kenya-collection",
     "logo": "https://opentermsarchive.org/images/collections/kenya.png",
     "languages": [
@@ -743,7 +749,7 @@
     },
     "totalServices": 25,
     "totalTerms": 106,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://102.68.86.60/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -753,10 +759,11 @@
     "name": "Demo",
     "tagline": "Services used by Open Terms Archive",
     "description": "The **Demo** collection tracks changes to the terms of use of services used by Open Terms Archive.\n\nThis provides a reference collection for best practices and enables the Open Terms Archive Core Team to be a user of the software it produces.\n",
-    "dataset": "https://github.com/OpenTermsArchive/demo-versions/releases",
+    "dataset": "http://162.19.74.224/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/demo-declarations",
     "versions": "https://github.com/OpenTermsArchive/demo-versions",
     "snapshots": "https://github.com/OpenTermsArchive/demo-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/demo-tracking-results",
     "donations": "https://opencollective.com/opentermsarchive",
     "logo": "https://opentermsarchive.org/images/collections/demo.png",
     "languages": [
@@ -794,7 +801,7 @@
     },
     "totalServices": 7,
     "totalTerms": 19,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://162.19.74.224/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -804,10 +811,11 @@
     "name": "DSA Systemic Risks Reports",
     "tagline": "Systemic risks reports mandated by the Digital Services Act",
     "description": "The European [Digital Services Act article 34](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng#art_34) mandates very large online platforms and search engines (VLOPSEs) to publish systemic risk assessments “at least once every year”. [Open Terms Archive](https://opentermsarchive.org/) makes these reports available independently from platforms hosting, and tracks any changes applied to the reports after they are published. This effort ensures the long term preservation of these documents to support research and guarantee platform accountability. This collection was created as a collaboration between [Open Terms Archive](https://opentermsarchive.org/) and [CheckFirst](https://checkfirst.network) as part of the [Hack the DSA](https://regulation-tech.cnam.fr/hack-the-dsa/) hackathon hosted by the CNAM’s _Chaire sur la Modération des Contenus_ in October 2025.",
-    "dataset": "https://github.com/OpenTermsArchive/dsa-reports-versions/releases",
+    "dataset": "http://51.38.36.133/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/dsa-reports-declarations",
     "versions": "https://github.com/OpenTermsArchive/dsa-reports-versions",
     "snapshots": "https://github.com/OpenTermsArchive/dsa-reports-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/dsa-reports-tracking-results",
     "languages": [
       "en"
     ],
@@ -852,7 +860,7 @@
     },
     "totalServices": 25,
     "totalTerms": 85,
-    "engineVersion": "17.0.1",
+    "engineVersion": "17.1.0",
     "endpoint": "http://51.38.36.133/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -862,10 +870,11 @@
     "name": "VLOPSEs United States",
     "tagline": "",
     "description": "",
-    "dataset": "https://github.com/OpenTermsArchive/vlopses-us-versions/releases",
+    "dataset": "http://38.146.25.84/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/vlopses-us-declarations",
     "versions": "https://github.com/OpenTermsArchive/vlopses-us-versions",
     "snapshots": "https://github.com/OpenTermsArchive/vlopses-us-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/vlopses-us-tracking-results",
     "languages": [
       "en"
     ],
@@ -892,7 +901,7 @@
     },
     "totalServices": 23,
     "totalTerms": 199,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://38.146.25.84/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -902,10 +911,11 @@
     "name": "VLOPSEs Australia",
     "tagline": "",
     "description": "",
-    "dataset": "https://github.com/OpenTermsArchive/vlopses-au-versions/releases",
+    "dataset": "http://139.99.155.143/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/vlopses-au-declarations",
     "versions": "https://github.com/OpenTermsArchive/vlopses-au-versions",
     "snapshots": "https://github.com/OpenTermsArchive/vlopses-au-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/vlopses-au-tracking-results",
     "languages": [
       "en"
     ],
@@ -932,7 +942,7 @@
     },
     "totalServices": 23,
     "totalTerms": 199,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://139.99.155.143/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -942,10 +952,11 @@
     "name": "VLOPSEs Ireland",
     "tagline": "",
     "description": "",
-    "dataset": "https://github.com/OpenTermsArchive/vlopses-ie-versions/releases",
+    "dataset": "http://193.24.234.158/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/vlopses-ie-declarations",
     "versions": "https://github.com/OpenTermsArchive/vlopses-ie-versions",
     "snapshots": "https://github.com/OpenTermsArchive/vlopses-ie-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/vlopses-ie-tracking-results",
     "languages": [
       "en"
     ],
@@ -972,7 +983,7 @@
     },
     "totalServices": 27,
     "totalTerms": 273,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://193.24.234.158/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -982,10 +993,11 @@
     "name": "VLOPSEs United Kingdom",
     "tagline": "",
     "description": "",
-    "dataset": "https://github.com/OpenTermsArchive/vlopses-gb-versions/releases",
+    "dataset": "http://57.129.129.3/collection-api/v1/dataset/latest/download",
     "declarations": "https://github.com/OpenTermsArchive/vlopses-gb-declarations",
     "versions": "https://github.com/OpenTermsArchive/vlopses-gb-versions",
     "snapshots": "https://github.com/OpenTermsArchive/vlopses-gb-snapshots",
+    "trackingResults": "https://github.com/OpenTermsArchive/vlopses-gb-tracking-results",
     "languages": [
       "en"
     ],
@@ -1012,7 +1024,7 @@
     },
     "totalServices": 24,
     "totalTerms": 210,
-    "engineVersion": "17.0.2",
+    "engineVersion": "17.1.0",
     "endpoint": "http://57.129.129.3/collection-api/v1/",
     "federated": false,
     "hasFeed": true
