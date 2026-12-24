@@ -50,7 +50,7 @@
     },
     "totalServices": 6,
     "totalTerms": 36,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://52.48.164.204/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -112,7 +112,7 @@
     },
     "totalServices": 50,
     "totalTerms": 142,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://86.54.83.121/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -175,7 +175,7 @@
     },
     "totalServices": 26,
     "totalTerms": 121,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://134.102.58.70/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -231,7 +231,7 @@
     },
     "totalServices": 13,
     "totalTerms": 51,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://134.102.58.170/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -681,76 +681,8 @@
     },
     "totalServices": 390,
     "totalTerms": 840,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://86.54.83.7/collection-api/v1/",
-    "federated": true,
-    "hasFeed": true
-  },
-  {
-    "id": "kenya",
-    "name": "Kenya",
-    "tagline": "Largest digital services used in Kenya",
-    "description": "The **Kenya** collection tracks changes to the terms of use of the largest digital services used in Kenya and written in English.\n\nThis collection is maintained by Clifford Ouma and volunteer contributors.\n",
-    "dataset": "http://102.68.86.60/collection-api/v1/dataset/latest/download",
-    "declarations": "https://github.com/OpenTermsArchive/kenya-declarations",
-    "versions": "https://github.com/OpenTermsArchive/kenya-versions",
-    "snapshots": "https://github.com/OpenTermsArchive/kenya-snapshots",
-    "trackingResults": "https://github.com/OpenTermsArchive/kenya-tracking-results",
-    "donations": "https://opencollective.com/opentermsarchive/projects/kenya-collection",
-    "logo": "https://opentermsarchive.org/images/collections/kenya.png",
-    "languages": [
-      "en"
-    ],
-    "jurisdictions": [
-      "KE"
-    ],
-    "trackingPeriods": [
-      {
-        "startDate": "2024-03-28T00:00:00.000Z",
-        "schedule": "30 */12 * * *",
-        "serverLocation": "Nairobi, KE"
-      }
-    ],
-    "governance": {
-      "Clifford Ouma": {
-        "url": "https://www.linkedin.com/in/clifford-ochieng/",
-        "logo": "https://avatars.githubusercontent.com/u/56266330?v=4",
-        "roles": [
-          "host",
-          "curator",
-          "maintainer"
-        ]
-      },
-      "Open Terms Archive": {
-        "url": "https://opentermsarchive.org",
-        "logo": "https://opentermsarchive.org/images/logo/logo-open-terms-archive-black.png",
-        "roles": [
-          "sysadmin",
-          "sponsor"
-        ]
-      },
-      "Volunteer contributors": {
-        "roles": [
-          "curator",
-          "maintainer"
-        ]
-      }
-    },
-    "i18n": {
-      "fr": {
-        "tagline": "Principaux services numériques utilisés au Kenya",
-        "description": "La collection **Kenya** suit les conditions d'utilisation des services les plus utilisés au Kenya en langue anglaise.\n\nCette collection est maintenue par Clifford Ouma et des contributeurs bénévoles.\n",
-        "governance": {
-          "Volunteer contributors": {
-            "name": "Contributeurs bénévoles"
-          }
-        }
-      }
-    },
-    "totalServices": 25,
-    "totalTerms": 106,
-    "engineVersion": "17.1.0",
-    "endpoint": "http://102.68.86.60/collection-api/v1/",
     "federated": true,
     "hasFeed": true
   },
@@ -801,7 +733,7 @@
     },
     "totalServices": 7,
     "totalTerms": 19,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://162.19.74.224/collection-api/v1/",
     "federated": true,
     "hasFeed": true
@@ -860,7 +792,7 @@
     },
     "totalServices": 25,
     "totalTerms": 85,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://51.38.36.133/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -901,7 +833,7 @@
     },
     "totalServices": 23,
     "totalTerms": 199,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://38.146.25.84/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -942,7 +874,7 @@
     },
     "totalServices": 23,
     "totalTerms": 199,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://139.99.155.143/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -983,7 +915,7 @@
     },
     "totalServices": 27,
     "totalTerms": 273,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://193.24.234.158/collection-api/v1/",
     "federated": false,
     "hasFeed": true
@@ -1024,7 +956,7 @@
     },
     "totalServices": 24,
     "totalTerms": 210,
-    "engineVersion": "17.1.0",
+    "engineVersion": "18.0.0",
     "endpoint": "http://57.129.129.3/collection-api/v1/",
     "federated": false,
     "hasFeed": true
